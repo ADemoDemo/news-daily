@@ -39,3 +39,13 @@ jobs:
             git push
             echo "✅ 已推送更新"
           fi
+
+      - name: Notify Feishu
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+        run: |
+          # 读取 news.md，用 jq 安全转义成 JSON 字符串，再拼成飞书 text 消息
+          TEXT=$(jq -Rs '{msg_type:"text", content:{text:.}}' news.md)
+          curl -sS -X POST "$FEISHU_WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            -d "$TEXT"
