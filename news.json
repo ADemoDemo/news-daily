@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-14T05:55:19.986508+00:00",
+  "updated": "2026-12-14T06:17:24.689778+00:00",
   "sources": {
     "reuters": {
       "name": "Reuters",
       "name_cn": "路透社",
       "count": 15,
       "articles": [
+        {
+          "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+          "published": "Mon, 14 Dec 2026 05:58:57 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5\" target=\"_blank\">Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
+        },
         {
           "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
@@ -25,16 +31,16 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5\" target=\"_blank\">Oil rebounds from four-month lows on fear of more Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
         },
         {
-          "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-          "published": "Mon, 14 Dec 2026 05:18:08 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5\" target=\"_blank\">India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
-        },
-        {
           "title": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
           "published": "Mon, 14 Dec 2026 05:34:19 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5\" target=\"_blank\">Earthquake in northwest China kills at least 61, damages thousands of houses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
+        },
+        {
+          "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+          "published": "Mon, 14 Dec 2026 05:18:08 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5\" target=\"_blank\">India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
         },
         {
           "title": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
@@ -51,7 +57,7 @@
         {
           "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
-          "published": "Mon, 14 Dec 2026 04:25:02 GMT",
+          "published": "Mon, 14 Dec 2026 05:32:53 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5\" target=\"_blank\">China's Xi says EU's trade diversification push should not mean excluding China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
         },
         {
@@ -69,7 +75,7 @@
         {
           "title": "US arrests ex-Bahamian police chief on money laundering, drug charges - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
-          "published": "Mon, 14 Dec 2026 04:29:43 GMT",
+          "published": "Mon, 14 Dec 2026 06:06:38 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5\" target=\"_blank\">US arrests ex-Bahamian police chief on money laundering, drug charges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
         },
         {
@@ -89,12 +95,6 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
           "published": "Mon, 14 Dec 2026 03:41:43 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5\" target=\"_blank\">Australian prime minister urges human control of AI amid wave of cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
-        },
-        {
-          "title": "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
-          "published": "Mon, 14 Dec 2026 05:31:17 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5\" target=\"_blank\">Doubt abounds in Asia's once-hot AI trade as governments step in</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
         }
       ]
     },
@@ -110,10 +110,22 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkRPVnFZak5sVzQxeWRneThjQmYxbkZqTng5VHVVYnJpdzRVdVd3TE9FSFdfZmxYcF9fOEk2cXotUlg5TU8yY21jQXRuTURTdjh3cVd5b0NONEEyanExbm5jUENYcVllS0VURU9yMDhKZjFYM2ZfdXRxRkhpYkd3QWxBdVI5OThHX18ybDhfY2xuNF9zbEx1eEtyMEpVYXhKS3MtTTdZMFY0bTNPRDhrTnBLdDNXUQ?oc=5\" target=\"_blank\">Trump Signals Possible Veto of Key Defense Bill Over Iran Limits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
+          "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkliTXhBam5LUGdBNkE0ckxmQWNtQWk4d04tWEJkQVA3LW81WEQ1MTdxczhfcFRFVU1Wb2lMNUtQT3VaaEhKY0I1XzV1QktsUGE1VFNEa3lzUGZ1eGMxb1pfZnA4WTlzZ0JJTnFSdlUtUU9VSWJTZ0l1UkNfSjVHWmhlWGhEQ0J6c2xIWUM2ZDhmWGVXQ1BtRzAzREVNa0pXYWtKc2doRWJzRU1nM2VfaFg1YnA?oc=5",
+          "published": "Mon, 14 Dec 2026 03:58:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkliTXhBam5LUGdBNkE0ckxmQWNtQWk4d04tWEJkQVA3LW81WEQ1MTdxczhfcFRFVU1Wb2lMNUtQT3VaaEhKY0I1XzV1QktsUGE1VFNEa3lzUGZ1eGMxb1pfZnA4WTlzZ0JJTnFSdlUtUU9VSWJTZ0l1UkNfSjVHWmhlWGhEQ0J6c2xIWUM2ZDhmWGVXQ1BtRzAzREVNa0pXYWtKc2doRWJzRU1nM2VfaFg1YnA?oc=5\" target=\"_blank\">Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+        },
+        {
           "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
           "published": "Mon, 14 Dec 2026 04:43:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5\" target=\"_blank\">Anthropic CEO Says None of Its Models Too Dangerous to Release</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+        },
+        {
+          "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+          "published": "Mon, 14 Dec 2026 02:29:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5\" target=\"_blank\">Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
           "title": "Comcast Weighs Changing Name Of Its Peacock Streaming Service - Bloomberg.com",
@@ -122,10 +134,10 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0R6YUQ1UlVQWVhiUm1aVzAtSmdzMU11YzhOQzd2eTdPd3B2YWFRVnhpV2FmdnZNQ21LVG4tRHlBTG4tcG5fUzB0OWxqbjRfREs3VnYwNXUxZ01nX0tBc29EOVVLZFFINkt4Q1Jha21pUURSeVhtSXVQRE41Rzh3Vkx3RW1GSmk2SWpGRzhiSWRMZmlQTUY4Z1VSd2pudHVwckh0RDVvVWJ6RHNSNDdyYzU1QkNJdw?oc=5\" target=\"_blank\">Comcast Weighs Changing Name Of Its Peacock Streaming Service</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
-          "title": "He Left India With $8. Now He’s Buying One of Its Biggest Banks - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSTB1YmVYRDltaTdkTjN6UTVzMlpGWi1nbW9leF9ybnQtSWI5WUFZdllfQzVCZE5zOFdfTExaVkxTTVlTWVI5MElhZENKZGpudjg1d2xIQUNzN1BtdjI3ejZiM09FaC11YjRRNDhhUFlCSTBESWFRZy1LNDNmaS04LXhRbDBhT1dMclpSYVRrMHZJS0ZRYk9yV25jUmEtT29JZGQ3UzRpVjEtdTNRY3hiV182NlJpOUl6Q0E?oc=5",
-          "published": "Mon, 14 Dec 2026 01:00:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOSTB1YmVYRDltaTdkTjN6UTVzMlpGWi1nbW9leF9ybnQtSWI5WUFZdllfQzVCZE5zOFdfTExaVkxTTVlTWVI5MElhZENKZGpudjg1d2xIQUNzN1BtdjI3ejZiM09FaC11YjRRNDhhUFlCSTBESWFRZy1LNDNmaS04LXhRbDBhT1dMclpSYVRrMHZJS0ZRYk9yV25jUmEtT29JZGQ3UzRpVjEtdTNRY3hiV182NlJpOUl6Q0E?oc=5\" target=\"_blank\">He Left India With $8. Now He’s Buying One of Its Biggest Banks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+          "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0FiT0gtVUlLUlg1dVlIUmV5ZkNsMGp0cnduTFF0UzdJcEJiam15aU9SUGVyN1RZOER1NHpIYVFIYW0wWHVJYVVLZ2JpLWV6S2tGcDhvZUVKV0h0WWdkWnlIczlCcV91enZteFhqZUlyTlVMOWFtUTdPd2lxNmpuWnRLMHNiM01hZDRlajEyVV9JV3FpZFpyX2g3VG1nYjhGbl9zU2ItazJVU1Q2M0Rn?oc=5",
+          "published": "Mon, 14 Dec 2026 03:12:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0FiT0gtVUlLUlg1dVlIUmV5ZkNsMGp0cnduTFF0UzdJcEJiam15aU9SUGVyN1RZOER1NHpIYVFIYW0wWHVJYVVLZ2JpLWV6S2tGcDhvZUVKV0h0WWdkWnlIczlCcV91enZteFhqZUlyTlVMOWFtUTdPd2lxNmpuWnRLMHNiM01hZDRlajEyVV9JV3FpZFpyX2g3VG1nYjhGbl9zU2ItazJVU1Q2M0Rn?oc=5\" target=\"_blank\">Trump Floats Ivanka Trump as Possible UN Ambassador Nominee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
           "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
@@ -140,28 +152,10 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1l1d01XLWpDWWlobjc5ZzdHWUcyOTA1ZXhHUWl4Y2lOWm1ZeFV2UjhBdWtkZ1NLZU1Ia2luUGRGNTNVNWVOZFFUQV8yeXVFanF4LVp4TWZ1STdyZXNhdUpScFh0Uk82VDF2cEhtTWNHbl8xRG9EdlJVLTJ1dUdJRDE5WTdlRWlqMHpYWlh1Q2Rsd1FiRE1RTEJGR25FTHFjNDV6YTM5NGpuajNIUEFN?oc=5\" target=\"_blank\">Tycoon Premji’s Family Office Bets on Infrastructure Assets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
-          "title": "Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5",
-          "published": "Mon, 14 Dec 2026 02:00:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5\" target=\"_blank\">Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
-        },
-        {
           "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
           "published": "Mon, 14 Dec 2026 05:03:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5\" target=\"_blank\">Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
-        },
-        {
-          "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-          "published": "Mon, 14 Dec 2026 02:29:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5\" target=\"_blank\">Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
-        },
-        {
-          "title": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027 - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
-          "published": "Sun, 13 Dec 2026 22:00:17 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5\" target=\"_blank\">AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
           "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
@@ -170,28 +164,34 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcll1MHBIYkNsd0dNdGNiWFRoTTU1OV9JdzJ4cTN0dnlnbDJCNzM1dWEtRUU5eURCTDJwUlkxZDNPNS12UnFHWnNUSGZXeTBQN0FTSE1yRzFGcGdXNUtDcmI3LUEzcElDY1k3emJkQ1hrOHhsUWZKdzlJdXdjVGQtUGFBQ21tZWFyLVZUWElhTHdpNDh2MWdnaGlXRVBhRUZNMVJuZmthUC15Rm8?oc=5\" target=\"_blank\">Trump Says US, India Nearing Trade Agreement Ahead of G20</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
-          "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
-          "published": "Sun, 13 Dec 2026 23:51:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5\" target=\"_blank\">CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+          "title": "Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5",
+          "published": "Mon, 14 Dec 2026 02:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5\" target=\"_blank\">Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
-          "title": "Burnham Will Confront Putin at G20 and Risk Trump Showdown - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2pHM3M0bnRNTkhMZ1MwVjFFb0FocjBsa0lSUU5HUDZUOTZybkYtczk4bG9XRXNjSjIyMVZ5OFFCR3hMbFYxUVRXTHNQaUU5RTkyUzlCRlBkYjhoeUVuZHhqaVlPaVpIWTdrU2pibzBKUWVEWTBhcjJoUFRkM2piOXhvWGRGZHNmY1U4SnNsOEZMRk03WmlZTXRmRjM5dHJ1T3lOSC1XQ2EwSFJxUjBqZ1l3SXQ?oc=5",
-          "published": "Sun, 13 Dec 2026 22:25:02 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2pHM3M0bnRNTkhMZ1MwVjFFb0FocjBsa0lSUU5HUDZUOTZybkYtczk4bG9XRXNjSjIyMVZ5OFFCR3hMbFYxUVRXTHNQaUU5RTkyUzlCRlBkYjhoeUVuZHhqaVlPaVpIWTdrU2pibzBKUWVEWTBhcjJoUFRkM2piOXhvWGRGZHNmY1U4SnNsOEZMRk03WmlZTXRmRjM5dHJ1T3lOSC1XQ2EwSFJxUjBqZ1l3SXQ?oc=5\" target=\"_blank\">Burnham Will Confront Putin at G20 and Risk Trump Showdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+          "title": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027 - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
+          "published": "Sun, 13 Dec 2026 22:00:17 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5\" target=\"_blank\">AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+        },
+        {
+          "title": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5",
+          "published": "Mon, 14 Dec 2026 02:31:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5\" target=\"_blank\">Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+        },
+        {
+          "title": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
+          "published": "Sun, 13 Dec 2026 23:51:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5\" target=\"_blank\">CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         },
         {
           "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdfRERaQVh0LWxlX0tYMWVJN05GS0NTOVZVZnRhSW15dmhNeHZ3VS03eHItVmFsb3ZwdmdsbGs4M19JWXA1bTBRZHpQSGViQ2lnNXpwZGRacTdxZldHQ3M5S2lWamE1U0hDOVhRU3NtNHVRWlVkV3pENzZReEpWUnpVb1d6N3hMdDAzUDM0SHBDLUg0a0h2TDk2ZzJLcmIySHlpSXRwNzFtWXhzeVQ1VU1uWWQzeUtGYXdFVmgxbTY0QTBESVE?oc=5",
           "published": "Sun, 13 Dec 2026 20:00:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdfRERaQVh0LWxlX0tYMWVJN05GS0NTOVZVZnRhSW15dmhNeHZ3VS03eHItVmFsb3ZwdmdsbGs4M19JWXA1bTBRZHpQSGViQ2lnNXpwZGRacTdxZldHQ3M5S2lWamE1U0hDOVhRU3NtNHVRWlVkV3pENzZReEpWUnpVb1d6N3hMdDAzUDM0SHBDLUg0a0h2TDk2ZzJLcmIySHlpSXRwNzFtWXhzeVQ1VU1uWWQzeUtGYXdFVmgxbTY0QTBESVE?oc=5\" target=\"_blank\">Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
-        },
-        {
-          "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG9zRVhjQ0pGZUJVd2RWRDE0YzN2em9kOXZ3MDB4WnU0MHF1RXJzZW9OWmk3ZUtQRGVUSEN1SjVrcUFFa2x0THNEOEM0RmtKRVF3dzlmOWFyUFJOaEpsbUpoTm54cW5ZdTJrVjFBS1lmTGpITm5OTVFscmNzUUtXaWhwdnc0QktiYkx6cENjcFcyN0kxZTlRUExXSXJ6UkRYWVpNdkNnay16MFM3YUlpQldn?oc=5",
-          "published": "Mon, 14 Dec 2026 01:27:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG9zRVhjQ0pGZUJVd2RWRDE0YzN2em9kOXZ3MDB4WnU0MHF1RXJzZW9OWmk3ZUtQRGVUSEN1SjVrcUFFa2x0THNEOEM0RmtKRVF3dzlmOWFyUFJOaEpsbUpoTm54cW5ZdTJrVjFBS1lmTGpITm5OTVFscmNzUUtXaWhwdnc0QktiYkx6cENjcFcyN0kxZTlRUExXSXJ6UkRYWVpNdkNnay16MFM3YUlpQldn?oc=5\" target=\"_blank\">Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh - WSJ",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5",
-          "published": "Mon, 14 Dec 2026 04:56:26 GMT",
+          "published": "Sun, 13 Dec 2026 10:30:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5\" target=\"_blank\">Markets Are Freaking Out—and That’s Fine With Kevin Warsh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
@@ -267,12 +267,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1PYkFSa1ppM2pELVJNWm55TjhGMEVhM2RUbU4xdExwc0JpQ05fVWM3b1F5WGxCLV9fMzF2NGpwcDJzYkZqR1NzdU9BckRoWlc2RUdDSU1mRlBSaUxGeVc5RkFlR3Nock9fNEk4?oc=5\" target=\"_blank\">Opinion | A New Church Committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
-          "title": "‘Belonging’ Review: A Gandhi From Italy - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkRLX3RfWDU0UjBVR2ZidHVST3kzQmItejlqa0NNSGc1VXNGNmJ1b3ltNUdyZlo5VHAwU2xCZElIekVIbUdfQkdjTDJXVWpHS09SQkFPYjRJYUxFNkdMYVJhMGM1dEcyTHp4eUZHXy1sdXFqU3VhWi0tMTBLMUFJYWtwbUpUTEtmd0RFaA?oc=5",
-          "published": "Sun, 13 Dec 2026 18:00:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkRLX3RfWDU0UjBVR2ZidHVST3kzQmItejlqa0NNSGc1VXNGNmJ1b3ltNUdyZlo5VHAwU2xCZElIekVIbUdfQkdjTDJXVWpHS09SQkFPYjRJYUxFNkdMYVJhMGM1dEcyTHp4eUZHXy1sdXFqU3VhWi0tMTBLMUFJYWtwbUpUTEtmd0RFaA?oc=5\" target=\"_blank\">‘Belonging’ Review: A Gandhi From Italy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
-        },
-        {
           "title": "Opinion | Long Lines for Medical Care - WSJ",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrM1R3NURHWmN3TUZ3NVkxOUtyWjBrMHdYb1hzU1JwSGMyeHpqVnJLV3ItcTZFV3JUbThHN1pTanVjSXpRR3duR1Qxa1VkdmI4UUJ2R004ckNfU2RjbzgzTWdwYnpldldUNTVzaEV1MlpYUQ?oc=5",
           "published": "Sun, 13 Dec 2026 18:41:00 GMT",
@@ -285,10 +279,16 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5\" target=\"_blank\">Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
-          "title": "Nikkei Rises 2.0%; Tech Stocks Advance - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazhLTlV1aG5abUs3eVlmd3Z6UjZ5LWZtc1RzME03eE5yOUNVVjhBRWNjTGJscWpkUWNJU2Frd1A3dGtyRXZ3M0l1TG5ueVlvTjZMOXFuZUYybnFpNVVVWTdWSWg2T2lKZVc3OFZxQzB5ZWNZSjBVeFI2Mm1fNU9oU2VVcWZ0cmM?oc=5",
-          "published": "Mon, 14 Dec 2026 00:30:00 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNazhLTlV1aG5abUs3eVlmd3Z6UjZ5LWZtc1RzME03eE5yOUNVVjhBRWNjTGJscWpkUWNJU2Frd1A3dGtyRXZ3M0l1TG5ueVlvTjZMOXFuZUYybnFpNVVVWTdWSWg2T2lKZVc3OFZxQzB5ZWNZSjBVeFI2Mm1fNU9oU2VVcWZ0cmM?oc=5\" target=\"_blank\">Nikkei Rises 2.0%; Tech Stocks Advance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+          "title": "‘Belonging’ Review: A Gandhi From Italy - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkRLX3RfWDU0UjBVR2ZidHVST3kzQmItejlqa0NNSGc1VXNGNmJ1b3ltNUdyZlo5VHAwU2xCZElIekVIbUdfQkdjTDJXVWpHS09SQkFPYjRJYUxFNkdMYVJhMGM1dEcyTHp4eUZHXy1sdXFqU3VhWi0tMTBLMUFJYWtwbUpUTEtmd0RFaA?oc=5",
+          "published": "Sun, 13 Dec 2026 18:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkRLX3RfWDU0UjBVR2ZidHVST3kzQmItejlqa0NNSGc1VXNGNmJ1b3ltNUdyZlo5VHAwU2xCZElIekVIbUdfQkdjTDJXVWpHS09SQkFPYjRJYUxFNkdMYVJhMGM1dEcyTHp4eUZHXy1sdXFqU3VhWi0tMTBLMUFJYWtwbUpUTEtmd0RFaA?oc=5\" target=\"_blank\">‘Belonging’ Review: A Gandhi From Italy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
+          "title": "Opinion | Work Gives More Than Charity - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81VFg2SXdVYTRPVW5hN2tmQ1BPdTU0SXE0VHpYQ29vZlBmSlhCSVBoYzdVMVZxSFZWT0VyZzJYNHFxNzZfaU9NajFEcktmbURUQ0ZWUnhWcF9KLUVrbVpDbUhxSVdiaGZ1SzR3ZC1LNnlyelU?oc=5",
+          "published": "Sun, 13 Dec 2026 20:58:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE81VFg2SXdVYTRPVW5hN2tmQ1BPdTU0SXE0VHpYQ29vZlBmSlhCSVBoYzdVMVZxSFZWT0VyZzJYNHFxNzZfaU9NajFEcktmbURUQ0ZWUnhWcF9KLUVrbVpDbUhxSVdiaGZ1SzR3ZC1LNnlyelU?oc=5\" target=\"_blank\">Opinion | Work Gives More Than Charity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         }
       ]
     },
@@ -298,22 +298,28 @@
       "count": 15,
       "articles": [
         {
-          "title": "Stocks rise as traders hold out hope for ‘Santa rally’ - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdC1QdE51aXFCeE5zcnE4TktkcFFvUW9qa1Vub2ZQRVJDc0RHMmtFblByLTZ4R3F5TG84Rm15bDEwRDRGM29OR1hBNTh4Yjl4WFVVUDcxSDFzZnQwcncwcGUtSVh6a2cwY1piVXduN3VzVS1sSGlLYnowVVYzTnhzdjZaUlo?oc=5",
-          "published": "Mon, 14 Dec 2026 04:20:40 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNdC1QdE51aXFCeE5zcnE4TktkcFFvUW9qa1Vub2ZQRVJDc0RHMmtFblByLTZ4R3F5TG84Rm15bDEwRDRGM29OR1hBNTh4Yjl4WFVVUDcxSDFzZnQwcncwcGUtSVh6a2cwY1piVXduN3VzVS1sSGlLYnowVVYzTnhzdjZaUlo?oc=5\" target=\"_blank\">Stocks rise as traders hold out hope for ‘Santa rally’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
-        },
-        {
-          "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5",
-          "published": "Mon, 14 Dec 2026 04:41:15 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5\" target=\"_blank\">BP brings down curtain on six decades in North Sea with $3.6bn asset sale</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+          "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamtKaGZuRmxzUzQ0NnV4ZFNKR2doOGtMZHVPa25ZUlFuSVlzYUJQNGFRUVFkWDhpTnhpRW5VVFlVWHpjbms2aU5PWlkwZzBsOU9ROEJyU1J0MlY4anlhTFhDUTgycjJKaElQSHctMmxVc3dxdXZVU2FCX2ZCYkNVR1VYSW8?oc=5",
+          "published": "Mon, 14 Dec 2026 05:02:43 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPamtKaGZuRmxzUzQ0NnV4ZFNKR2doOGtMZHVPa25ZUlFuSVlzYUJQNGFRUVFkWDhpTnhpRW5VVFlVWHpjbms2aU5PWlkwZzBsOU9ROEJyU1J0MlY4anlhTFhDUTgycjJKaElQSHctMmxVc3dxdXZVU2FCX2ZCYkNVR1VYSW8?oc=5\" target=\"_blank\">US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
           "title": "China’s Xi Jinping warns EU against ‘de-Sinicising’ trade as G20 opens - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3h3V1ExUHBhel82REt2R0t6M0JMZ0pWNERTUTdxelJKS19BUTFHazVvcjF0S21LVnZMLWdFQ1dhQ2pfMnVXNk8wWUFsdV8yV2V1QmdlZmlwQU16eEs4NjFhQ0ViZy16YTBOcHJnRDVUWXpYSEprYjh6WFZIbUZKZ0tMRnQ?oc=5",
-          "published": "Mon, 14 Dec 2026 03:57:25 GMT",
+          "published": "Mon, 14 Dec 2026 03:59:07 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3h3V1ExUHBhel82REt2R0t6M0JMZ0pWNERTUTdxelJKS19BUTFHazVvcjF0S21LVnZMLWdFQ1dhQ2pfMnVXNk8wWUFsdV8yV2V1QmdlZmlwQU16eEs4NjFhQ0ViZy16YTBOcHJnRDVUWXpYSEprYjh6WFZIbUZKZ0tMRnQ?oc=5\" target=\"_blank\">China’s Xi Jinping warns EU against ‘de-Sinicising’ trade as G20 opens</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
+          "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5",
+          "published": "Mon, 14 Dec 2026 00:10:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5\" target=\"_blank\">BP brings down curtain on six decades in North Sea with $3.6bn asset sale</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’ - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdC1QdE51aXFCeE5zcnE4TktkcFFvUW9qa1Vub2ZQRVJDc0RHMmtFblByLTZ4R3F5TG84Rm15bDEwRDRGM29OR1hBNTh4Yjl4WFVVUDcxSDFzZnQwcncwcGUtSVh6a2cwY1piVXduN3VzVS1sSGlLYnowVVYzTnhzdjZaUlo?oc=5",
+          "published": "Mon, 14 Dec 2026 04:20:40 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNdC1QdE51aXFCeE5zcnE4TktkcFFvUW9qa1Vub2ZQRVJDc0RHMmtFblByLTZ4R3F5TG84Rm15bDEwRDRGM29OR1hBNTh4Yjl4WFVVUDcxSDFzZnQwcncwcGUtSVh6a2cwY1piVXduN3VzVS1sSGlLYnowVVYzTnhzdjZaUlo?oc=5\" target=\"_blank\">Stocks rise as traders hold out hope for ‘Santa rally’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
           "title": "Burnham and von der Leyen will not boycott Putin’s G20 summit video call - Financial Times",
@@ -340,6 +346,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0FjVGdUdnRhQ1E4ZmYtdEc2MGFRdXUzNV9RamFpZzhQR19zVHVCLTItZEF1bko4YXhPTzBSdXpWRV9MQk05Uk1UbFBKbnBneGl0S0owVThOMTBPaU92QXFLY3pJZ2JyNE1fOUpFTkliMmRCVXM0UTR1SGNTV3FiXzQxeW8?oc=5\" target=\"_blank\">‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
+          "title": "The local lawmakers reining in AI - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5",
+          "published": "Mon, 14 Dec 2026 05:02:43 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5\" target=\"_blank\">The local lawmakers reining in AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
           "title": "Chip-backed AI debt deals surpass $200bn - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMGtvMUFGNHZSSlFOOEtOcmJRWjdnX3dMcGI1RWZNLXo4bzBXOFM1SFY4M3hBMmNOdVVjcUcxc0xGeWs4T3EwV2FjTC1CdU51VVZOWGQ4VzZZT2tzUmhJZjZyU2ZxOXlmVlRpU3QwZjFkM1ByVlloRjdDT01xVDM4OHdCZHQ?oc=5",
           "published": "Sun, 13 Dec 2026 21:00:07 GMT",
@@ -360,7 +372,7 @@
         {
           "title": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEhENlZBYkpnZkQ1NTg5MFptN3daR0taVTBoRm5OM0hTenllc2gwMnhyWlFFM3U1ZHJUck1NSDAtS0ZtcEowRXFVMS1GVS1VTmJOOVNnUVNwWU05Qk54b0dieXBQQ1lTS3FGSjBBdXhxMXlJcUg0VmpvcGxFdUEyUU5HbU4?oc=5",
-          "published": "Mon, 14 Dec 2026 02:50:56 GMT",
+          "published": "Mon, 14 Dec 2026 04:18:55 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEhENlZBYkpnZkQ1NTg5MFptN3daR0taVTBoRm5OM0hTenllc2gwMnhyWlFFM3U1ZHJUck1NSDAtS0ZtcEowRXFVMS1GVS1VTmJOOVNnUVNwWU05Qk54b0dieXBQQ1lTS3FGSjBBdXhxMXlJcUg0VmpvcGxFdUEyUU5HbU4?oc=5\" target=\"_blank\">Japan Inc reports most bullish sentiment in three decades</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
@@ -374,18 +386,6 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5",
           "published": "Sun, 13 Dec 2026 14:00:07 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5\" target=\"_blank\">US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
-        },
-        {
-          "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYms4bFhRMFRrd2Z0Ujcyd2JleVRqOVl0Y1pldUYxcHBvMkVwVTNpLTZuVUZPbml1d0lNUEZWYVliNHBvSFFQWFBrX0lFMGRYUV9FbzVILXJXX0s5azlWSm5GU2pnTHJrWGROdVBZN1F2N0hkUUh3STZGa3dMemlkMTlNa1U?oc=5",
-          "published": "Sat, 12 Dec 2026 17:11:14 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNYms4bFhRMFRrd2Z0Ujcyd2JleVRqOVl0Y1pldUYxcHBvMkVwVTNpLTZuVUZPbml1d0lNUEZWYVliNHBvSFFQWFBrX0lFMGRYUV9FbzVILXJXX0s5azlWSm5GU2pnTHJrWGROdVBZN1F2N0hkUUh3STZGa3dMemlkMTlNa1U?oc=5\" target=\"_blank\">Trump accuses Zelenskyy of obstructing peace efforts in tense call</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
-        },
-        {
-          "title": "A desperately needed reset in Israel - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWNaTmVRSThwdWhMQ2xQMDFQcHkxaEl4ekRqYXdjcmktX3BqZV9ydEtlMV9UTkdGeWpldnpacDBsZzN6VGZOT0k1b2w0LXFRS2hzTVpFZllPV0s3Zmd6c1p1c3BqT0FsYzQ4QVhMZnF5dmZwd0hSV3lRT0ZhdnhRaTZfdWk?oc=5",
-          "published": "Sun, 13 Dec 2026 12:00:08 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWNaTmVRSThwdWhMQ2xQMDFQcHkxaEl4ekRqYXdjcmktX3BqZV9ydEtlMV9UTkdGeWpldnpacDBsZzN6VGZOT0k1b2w0LXFRS2hzTVpFZllPV0s3Zmd6c1p1c3BqT0FsYzQ4QVhMZnF5dmZwd0hSV3lRT0ZhdnhRaTZfdWk?oc=5\" target=\"_blank\">A desperately needed reset in Israel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         }
       ]
     },
@@ -437,6 +437,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBDdnE2U2lkREI0OUtZMWgxUEZ2Q3VHaUlGc1owVzlwZFEzS3pwblVWR0tEQV9LTFRtanVRdW1KdXdtUnVZby1QblMyNnh3ME9aMVdvWWFKcWV2dFBmSTFIR0QxZ0dCamNkdmlucWIzRDJSa2tQcVVyVdIBfkFVX3lxTE10UWU5a0x0RmF3bmJCU3JjcEZRSXlOaW9lSmJFTzdDeDZfOEdHVHc5TmJoVWRNc0ZUdFItaDdkVGJZa3NvVVZROHAySXlIemxWa3pBNDhzclJENU1OS3BYb3FYRVJZcUNVUF9kdXNvc1BkZjVnRHlnb1JqaGFWQQ?oc=5\" target=\"_blank\">Microsoft president warns lack of public trust could hold back AI innovation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
         },
         {
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5",
+          "published": "Mon, 14 Dec 2026 05:46:19 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5\" target=\"_blank\">Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+        },
+        {
           "title": "Fed's Warsh may not be able to avoid the Cook case much longer - CNBC",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdS01Y3ZvQWRWVjVXUlhwNmhDRU1lUTVmTWdMbFc5Q1JZT0dKRVV1ODZqcDlRSldTMHI0UUJXM1dvb1ZVNHVPaU13UzJuQ0VqVGJtcUczellsS1Z6ZjUySmtZdG80cVQ1VWJnelZhTF9icGlRT1V1QlJ6U1QzSlMtT0NqYnk0NVF5UUHSAY8BQVVfeXFMTnRCWXdQVDBLczI0c256dXVZeEtFU1E0a1JTOGxmZTQtVGh2emR6bmFEQU1ZSHZlLWxXVnFLS0RsZXFqbGFHQ1J2Q0p5M0ZoTVhqTklHUC05SzFraWJqZUlNVTdYeWU0dmljLVlTTkZIay1GUG9KT2RjQktyNEYxWEdmNDItVFNOSzZPUTdPVEE?oc=5",
           "published": "Sun, 13 Dec 2026 22:47:31 GMT",
@@ -473,12 +479,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBPeVZjYmxKeF9PTGt5clJPQ2VfZ2NnSno5THUyQ0JMUmhnOV9NYlNGMDFNRWpKWTVpMXpsWnRtRkprQVdKX2Z6dnMwV05Wa2hRYlNkb21MUS01dVZHb2dQb3FmNXhoNmI2VWlMWTdzSzdZbkk3b2FBa1dudTJHZ9IBgwFBVV95cUxPQXN3SzNTZC1UMWVpQlIzSUwxQXdYOVNsOEVVak1sSHk2X00wbnNQc19URkZ4UTRsbUduS05VMWc0RjFWSzFkUDBXWkprVFlaUHlxU1d0ZEpVZ2ctMFhoRkpTT3JqZTZpdUE0eUZaaTE0LUhmUnpBN1JzUXN2QldCd2U3dw?oc=5\" target=\"_blank\">Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
         },
         {
-          "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
-          "published": "Sun, 13 Dec 2026 13:37:55 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5\" target=\"_blank\">Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
-        },
-        {
           "title": "Goldman Sachs says buy these stocks ahead of 2027 - CNBC",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14SWxxYmJFWW5HMnJOZ0xZY1Z6dEZrYzNSR0h4dm5abXVkcGJheWJhVU5GWUdNeHBBX3RWR25aY185Z1IyMVBNNFZCUjFkQVdoQzVoV0lYc0VPR29GcllwNlZJZnpEa1B1MnF2VUQtclVMSGN0NGdlY0c5UlhZSTQ?oc=5",
           "published": "Sun, 13 Dec 2026 13:32:24 GMT",
@@ -498,22 +498,28 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXBiT01IdTZLRUgyZHJSQTdYeGpJU1VqUnNiWjVxbmEybWZaSF96MWJxYzNwa081amN5YXpmWUFYSU10emdMeVh0alJDQ0dRcVRqQllNQ1M3V2FDSlFHcVdKRTcybnVfRlNqZ3oxeFdQSGxSMWJPS2t6ZmY5MlMzZjFBM0YyOVJnQjRBY0JyMkZQSmNYN2haLWttSUFpb253ekQzOXBnVlIxOXAwV2ZEWEpvb1JIZVdGY2phbXlvTVVSRzY2M2U5dHJlNUNNX2hwVUpwNS130gHWAUFVX3lxTE5paFZyUHRZY081OW8xM3E3Y2otaEhTOURxUjBRTGxPWG9IY2F3WjNzUzhCQU9WSWZzR0h4d1Z6eWZmWjRmcmxpVkR1ZXB1c3RjbHFSQnRrRTJXeXZZejcyVW9pVVhackhuSkZIeWN3STdJRkhxc1hTSF95SUlZWUhlSzlIWkFGS1M5anpZZldKRW5KTE1lQWVZNzZ2NU9XN2VMUzV1ZW8tV0pXWDh5dU5CaFVkVHUxc29HWmVUeDY3TGlSUnFDeXRqSkJwQ0dLUXVqRndQNGc?oc=5\" target=\"_blank\">Exclusive | G20 risks first summit with no joint declaration as China, Global South defy US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         },
         {
+          "title": "Xi urges ‘every effort’ to save earthquake victims as death toll rises to 39 - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEl6cjBQU0lMNjhQNkxkZ2I3SmJMU25xdUpQVDRaVWh6QTZuX2tINm96OHc3bnluY2EwR0RKTmt1MWt0SnNILVNlYUoySGhtX3BiQ1JGcFowUThQVVlHcm4xQ3JZZ2lSN1EwbldDUUIxb2wtS3dGMFhrLTNTa29ISWxfd1R3SDlzZFBRaFgxSWhxNG9iZmVZdjdNU2FsQTVWVS1naGszSFl3SHFDYTBKSVdWa0UtV0x2eHYxNVJIWmo4amhkVVVxM9IByAFBVV95cUxPdWZMekxzRWtHVks0TXpuWjFsNnVuZUtKbTM2NmtLWC1vTEt1WTltdjJ5YzJtem9DX3d0eWREbmdkUVM2SnhjY3BUY1JqNGtjOFhyVUpSSDM0U2lqcXpzWS1sd09pa3hZc1VINi1pTlhVbTU1YkFRblFfaXlfWmNrdFZ1Q0QtN0dDQy11TE9DTERRb3EzcWVPUy1xcVA1RWRlczA1cUJHN3Fod192Njd2TEFfSUtwWmN5WFE1YmY5QXY0eTBwbmh4Zw?oc=5",
+          "published": "Mon, 14 Dec 2026 01:21:59 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEl6cjBQU0lMNjhQNkxkZ2I3SmJMU25xdUpQVDRaVWh6QTZuX2tINm96OHc3bnluY2EwR0RKTmt1MWt0SnNILVNlYUoySGhtX3BiQ1JGcFowUThQVVlHcm4xQ3JZZ2lSN1EwbldDUUIxb2wtS3dGMFhrLTNTa29ISWxfd1R3SDlzZFBRaFgxSWhxNG9iZmVZdjdNU2FsQTVWVS1naGszSFl3SHFDYTBKSVdWa0UtV0x2eHYxNVJIWmo4amhkVVVxM9IByAFBVV95cUxPdWZMekxzRWtHVks0TXpuWjFsNnVuZUtKbTM2NmtLWC1vTEt1WTltdjJ5YzJtem9DX3d0eWREbmdkUVM2SnhjY3BUY1JqNGtjOFhyVUpSSDM0U2lqcXpzWS1sd09pa3hZc1VINi1pTlhVbTU1YkFRblFfaXlfWmNrdFZ1Q0QtN0dDQy11TE9DTERRb3EzcWVPUy1xcVA1RWRlczA1cUJHN3Fod192Njd2TEFfSUtwWmN5WFE1YmY5QXY0eTBwbmh4Zw?oc=5\" target=\"_blank\">Xi urges ‘every effort’ to save earthquake victims as death toll rises to 39</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
+        },
+        {
           "title": "Epstein documentary reveals fresh allegations about ex-prince Andrew - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalRQTnA1ZzZ2RjZJVUM5R28zeUxrUkNFSHhqMmNzOGFsbzBtTjViRnVRMFFRVHRfUWpmOTRNY1BQY2x3UlE3dEtJZXFKRElLenJOUU9NOGVZeGxJU2FxYzN5UW1wQnpBQXFweE5sSUQzaFpUMlh6cll2UXd4TFZpNW9XNXR6MmNqZUhxdC01N0dqenA4cFY3dTBvRnlnaDJuWlpfQVEtZ25pZUwzb1VRNnFIc2JDVWJYTl9LcXFfa3HSAcABQVVfeXFMTjQ5RFl3Mk9YR1FTclBNclF1NzBNZEJVRlctWWVVQlVKb1hxQVVsTmhxaE1mTzJyNGlhTklaTEFPVkw4ZmVIQnp0SXNmcHJMZjlhdTlCNFZXMTMycUZOMndrUHZ4ZnNZRThEZFIzNzlubUlCRVIwXzk0RzdILS15QURkNUZEY2s1enNtTGdfSl9tOTg5T2lNRzlocmRvVW1EVkttSElKbjUwNWtWRHVPSnhBcldVbURMcm9YVmxxMDdV?oc=5",
           "published": "Sun, 13 Dec 2026 18:11:30 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalRQTnA1ZzZ2RjZJVUM5R28zeUxrUkNFSHhqMmNzOGFsbzBtTjViRnVRMFFRVHRfUWpmOTRNY1BQY2x3UlE3dEtJZXFKRElLenJOUU9NOGVZeGxJU2FxYzN5UW1wQnpBQXFweE5sSUQzaFpUMlh6cll2UXd4TFZpNW9XNXR6MmNqZUhxdC01N0dqenA4cFY3dTBvRnlnaDJuWlpfQVEtZ25pZUwzb1VRNnFIc2JDVWJYTl9LcXFfa3HSAcABQVVfeXFMTjQ5RFl3Mk9YR1FTclBNclF1NzBNZEJVRlctWWVVQlVKb1hxQVVsTmhxaE1mTzJyNGlhTklaTEFPVkw4ZmVIQnp0SXNmcHJMZjlhdTlCNFZXMTMycUZOMndrUHZ4ZnNZRThEZFIzNzlubUlCRVIwXzk0RzdILS15QURkNUZEY2s1enNtTGdfSl9tOTg5T2lNRzlocmRvVW1EVkttSElKbjUwNWtWRHVPSnhBcldVbURMcm9YVmxxMDdV?oc=5\" target=\"_blank\">Epstein documentary reveals fresh allegations about ex-prince Andrew</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         },
         {
-          "title": "Azealia Banks’ gig ‘postponed’ after ‘appalling’ racist rant about Jacky Liang - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhxaktDY1d5ZDlvWlA3YWRrVnktUGFwQ0M4T09wZXluOTh4Mkk5cHhYUTlST09DVUdkQWc2WnhsMmFRM3l3bDJTdTYxR0NjdXp3R2xlYktKbXpieDk3NUplVXVRQ3FKSjNFazMwUk5EblhJODVEZkM4N3ZHUTlELVgxbXBYUW10MW5Gd0JYTHp4Ykl6YnRwZUcyYUY3eTBIUFMxNDBCRkRfTUxldWRjb3lOVjVacVBjY29vbWY5UzRGYWFIdXBNc0Z2REJWaHMxbWJIS1ozUUjSAdgBQVVfeXFMUFE3UWx3ZmNnQ3dvaDRVdWM4UmlDLVRVMGlfMFZ6LW1xaVlDNkpyTmZ1TndtMWpTYXcydFJENndrVVNkRHk0NUdwckVUVHdtLThVNUtraU9XRzhlNlBNMU4xdjl3OGtWb1pQUmQ4di1kc0ZtYTR1S0hZNWRMckk3akVDaFg0Sk5BdmszSlptVFQ5OWRTaDNodGxNX1FCTVQ2MndkY0NURENuTXRESUhMQU5sd19UQnFiZ0hhVnBOakxPTHlWZUNYbDRWYmlqb0huY2luc3RkOVk3?oc=5",
-          "published": "Sun, 13 Dec 2026 07:48:54 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhxaktDY1d5ZDlvWlA3YWRrVnktUGFwQ0M4T09wZXluOTh4Mkk5cHhYUTlST09DVUdkQWc2WnhsMmFRM3l3bDJTdTYxR0NjdXp3R2xlYktKbXpieDk3NUplVXVRQ3FKSjNFazMwUk5EblhJODVEZkM4N3ZHUTlELVgxbXBYUW10MW5Gd0JYTHp4Ykl6YnRwZUcyYUY3eTBIUFMxNDBCRkRfTUxldWRjb3lOVjVacVBjY29vbWY5UzRGYWFIdXBNc0Z2REJWaHMxbWJIS1ozUUjSAdgBQVVfeXFMUFE3UWx3ZmNnQ3dvaDRVdWM4UmlDLVRVMGlfMFZ6LW1xaVlDNkpyTmZ1TndtMWpTYXcydFJENndrVVNkRHk0NUdwckVUVHdtLThVNUtraU9XRzhlNlBNMU4xdjl3OGtWb1pQUmQ4di1kc0ZtYTR1S0hZNWRMckk3akVDaFg0Sk5BdmszSlptVFQ5OWRTaDNodGxNX1FCTVQ2MndkY0NURENuTXRESUhMQU5sd19UQnFiZ0hhVnBOakxPTHlWZUNYbDRWYmlqb0huY2luc3RkOVk3?oc=5\" target=\"_blank\">Azealia Banks’ gig ‘postponed’ after ‘appalling’ racist rant about Jacky Liang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
-        },
-        {
           "title": "Exclusive | Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1BoSktKTHdvbVFIMksyOXZVejBmQ1JwYl94Y1lWMjhwSHBkU1dVMUxHWFhQQ1NwQkhxRmNmRFdoZ2JCZVJoSjVsbktLN2J0NHdGQzZicTBEbUNhQ3FCVFRtM0poQll6T2h6TEp5enBiMVNVQ2EwTzVvTTExOHJFdDNyLXJNek9hWnZHMmN1aUlCcHI4M01oNmthaHpEbXc1dnhlQURQR1pOenJZdzVYQm9YNDhjZVlGVjZsaFVncFNWNGFhS0Z0aXVEOXhVdVFpNGpFb0NuaTRESUdB0gHcAUFVX3lxTE10TUNCeUg0NE5jdkZlOXBJUjZqSmdteXd5VVVkS3YwVVJwWWx6cFZwMC10V3Y3eTF1MkV0UDN0NnZWdEQ5elhidnlGZTJjZ0VsZHc0NEYwcUhqMEktZGxvQ18wOEFaTmRtdXlta1FyRTJ5LWs5YXlDV3FPSVhxNDhPT3cwY2tHSzVvTTVLeVFYbkJNWDFyWWx4RW1Yb2JUeWlSSnFvUmRUSG9LOEtIYmlkR0xFeEdlZzYxT1k3STBNOXl1c1VkVGtFM3pqOFhhNFhTOW1oTG1OLVN3RTc?oc=5",
           "published": "Sun, 13 Dec 2026 11:00:06 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1BoSktKTHdvbVFIMksyOXZVejBmQ1JwYl94Y1lWMjhwSHBkU1dVMUxHWFhQQ1NwQkhxRmNmRFdoZ2JCZVJoSjVsbktLN2J0NHdGQzZicTBEbUNhQ3FCVFRtM0poQll6T2h6TEp5enBiMVNVQ2EwTzVvTTExOHJFdDNyLXJNek9hWnZHMmN1aUlCcHI4M01oNmthaHpEbXc1dnhlQURQR1pOenJZdzVYQm9YNDhjZVlGVjZsaFVncFNWNGFhS0Z0aXVEOXhVdVFpNGpFb0NuaTRESUdB0gHcAUFVX3lxTE10TUNCeUg0NE5jdkZlOXBJUjZqSmdteXd5VVVkS3YwVVJwWWx6cFZwMC10V3Y3eTF1MkV0UDN0NnZWdEQ5elhidnlGZTJjZ0VsZHc0NEYwcUhqMEktZGxvQ18wOEFaTmRtdXlta1FyRTJ5LWs5YXlDV3FPSVhxNDhPT3cwY2tHSzVvTTVLeVFYbkJNWDFyWWx4RW1Yb2JUeWlSSnFvUmRUSG9LOEtIYmlkR0xFeEdlZzYxT1k3STBNOXl1c1VkVGtFM3pqOFhhNFhTOW1oTG1OLVN3RTc?oc=5\" target=\"_blank\">Exclusive | Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
+        },
+        {
+          "title": "Azealia Banks’ gig ‘postponed’ after ‘appalling’ racist rant about Jacky Liang - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhxaktDY1d5ZDlvWlA3YWRrVnktUGFwQ0M4T09wZXluOTh4Mkk5cHhYUTlST09DVUdkQWc2WnhsMmFRM3l3bDJTdTYxR0NjdXp3R2xlYktKbXpieDk3NUplVXVRQ3FKSjNFazMwUk5EblhJODVEZkM4N3ZHUTlELVgxbXBYUW10MW5Gd0JYTHp4Ykl6YnRwZUcyYUY3eTBIUFMxNDBCRkRfTUxldWRjb3lOVjVacVBjY29vbWY5UzRGYWFIdXBNc0Z2REJWaHMxbWJIS1ozUUjSAdgBQVVfeXFMUFE3UWx3ZmNnQ3dvaDRVdWM4UmlDLVRVMGlfMFZ6LW1xaVlDNkpyTmZ1TndtMWpTYXcydFJENndrVVNkRHk0NUdwckVUVHdtLThVNUtraU9XRzhlNlBNMU4xdjl3OGtWb1pQUmQ4di1kc0ZtYTR1S0hZNWRMckk3akVDaFg0Sk5BdmszSlptVFQ5OWRTaDNodGxNX1FCTVQ2MndkY0NURENuTXRESUhMQU5sd19UQnFiZ0hhVnBOakxPTHlWZUNYbDRWYmlqb0huY2luc3RkOVk3?oc=5",
+          "published": "Sun, 13 Dec 2026 07:48:54 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhxaktDY1d5ZDlvWlA3YWRrVnktUGFwQ0M4T09wZXluOTh4Mkk5cHhYUTlST09DVUdkQWc2WnhsMmFRM3l3bDJTdTYxR0NjdXp3R2xlYktKbXpieDk3NUplVXVRQ3FKSjNFazMwUk5EblhJODVEZkM4N3ZHUTlELVgxbXBYUW10MW5Gd0JYTHp4Ykl6YnRwZUcyYUY3eTBIUFMxNDBCRkRfTUxldWRjb3lOVjVacVBjY29vbWY5UzRGYWFIdXBNc0Z2REJWaHMxbWJIS1ozUUjSAdgBQVVfeXFMUFE3UWx3ZmNnQ3dvaDRVdWM4UmlDLVRVMGlfMFZ6LW1xaVlDNkpyTmZ1TndtMWpTYXcydFJENndrVVNkRHk0NUdwckVUVHdtLThVNUtraU9XRzhlNlBNMU4xdjl3OGtWb1pQUmQ4di1kc0ZtYTR1S0hZNWRMckk3akVDaFg0Sk5BdmszSlptVFQ5OWRTaDNodGxNX1FCTVQ2MndkY0NURENuTXRESUhMQU5sd19UQnFiZ0hhVnBOakxPTHlWZUNYbDRWYmlqb0huY2luc3RkOVk3?oc=5\" target=\"_blank\">Azealia Banks’ gig ‘postponed’ after ‘appalling’ racist rant about Jacky Liang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         },
         {
           "title": "Gu hits back at China fans over backlash for slow response to Liang’s death - South China Morning Post",
@@ -547,9 +553,9 @@
         },
         {
           "title": "Exclusive | Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHEyOVBGMm1MVmdZbDlVakh3eWZUODFic2pzcEhnR2lBa2dqelR3NmhhZjZZUjJ3REtXVVVSc3RfVFl4VXhHOV9VcGpDTThCbnpBSXd4NGRyN3cyVm4tTlp1STFXZUEtNXU2MGF5LXFwVG1LZGwyYV9peFJNWmNmd0U2Y054emN4SXBjOTFJRndNUDlmMExPd3poa0UyNHdXZjAyYVJ0YkxzUFNhT0VlMjVpc05FanNWM050bkRuNXhCY0o0ZURWOVlJX1dQLWxIWGVCbnVn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHEyOVBGMm1MVmdZbDlVakh3eWZUODFic2pzcEhnR2lBa2dqelR3NmhhZjZZUjJ3REtXVVVSc3RfVFl4VXhHOV9VcGpDTThCbnpBSXd4NGRyN3cyVm4tTlp1STFXZUEtNXU2MGF5LXFwVG1LZGwyYV9peFJNWmNmd0U2Y054emN4SXBjOTFJRndNUDlmMExPd3poa0UyNHdXZjAyYVJ0YkxzUFNhT0VlMjVpc05FanNWM050bkRuNXhCY0o0ZURWOVlJX1dQLWxIWGVCbnVn0gHWAUFVX3lxTE16SlZrbElORWxobFhQRE5zdDhXUXpuRUZrNklTMWhLRzFwbm1kZEVnQWNvOTlQRTB2RTFyYTRiUmpkVHFFYVRIbU9DSE9oQloyRElmV2tDS29SUXRHSVpqQV9OQmIwdy1KUU9uaVl4Q0xac0d4TTFyVF82bnBEdUh0SjJiX2JPNXh1OEZrYWN5anBTTTUwblFWU0lhV2NqLWZYV3RETlBUenlqMWlEU1BCa3ZXVE9OWXpXd3BNU0pCLW12Y0ktbUpGZHd1R1pWaWMtZjFHUGc?oc=5",
           "published": "Mon, 14 Dec 2026 00:30:08 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHEyOVBGMm1MVmdZbDlVakh3eWZUODFic2pzcEhnR2lBa2dqelR3NmhhZjZZUjJ3REtXVVVSc3RfVFl4VXhHOV9VcGpDTThCbnpBSXd4NGRyN3cyVm4tTlp1STFXZUEtNXU2MGF5LXFwVG1LZGwyYV9peFJNWmNmd0U2Y054emN4SXBjOTFJRndNUDlmMExPd3poa0UyNHdXZjAyYVJ0YkxzUFNhT0VlMjVpc05FanNWM050bkRuNXhCY0o0ZURWOVlJX1dQLWxIWGVCbnVn?oc=5\" target=\"_blank\">Exclusive | Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHEyOVBGMm1MVmdZbDlVakh3eWZUODFic2pzcEhnR2lBa2dqelR3NmhhZjZZUjJ3REtXVVVSc3RfVFl4VXhHOV9VcGpDTThCbnpBSXd4NGRyN3cyVm4tTlp1STFXZUEtNXU2MGF5LXFwVG1LZGwyYV9peFJNWmNmd0U2Y054emN4SXBjOTFJRndNUDlmMExPd3poa0UyNHdXZjAyYVJ0YkxzUFNhT0VlMjVpc05FanNWM050bkRuNXhCY0o0ZURWOVlJX1dQLWxIWGVCbnVn0gHWAUFVX3lxTE16SlZrbElORWxobFhQRE5zdDhXUXpuRUZrNklTMWhLRzFwbm1kZEVnQWNvOTlQRTB2RTFyYTRiUmpkVHFFYVRIbU9DSE9oQloyRElmV2tDS29SUXRHSVpqQV9OQmIwdy1KUU9uaVl4Q0xac0d4TTFyVF82bnBEdUh0SjJiX2JPNXh1OEZrYWN5anBTTTUwblFWU0lhV2NqLWZYV3RETlBUenlqMWlEU1BCa3ZXVE9OWXpXd3BNU0pCLW12Y0ktbUpGZHd1R1pWaWMtZjFHUGc?oc=5\" target=\"_blank\">Exclusive | Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         },
         {
           "title": "Viral Hong Kong-born doctor of Chinese medicine on its ‘transformative’ power - South China Morning Post",
@@ -574,12 +580,6 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU44b1cyWnQxTDNtemJpQ1VaZkI5TmNBaUtneC1jQjNza0cyTWs4dGI1Y1J0ZER0ell3c05UUE9rS01EV19iS2hOdG9UemMxSnA5bnRidFlGQnBJQXVGUFFMWmNFTC1UMW9NZF9NeF9FVWpyQmlKaC1jbUxSamJMd0xxR3UyT0laVk9PcTFkRzhOSi1wb2x2VlE2ekl0ZmhtNEFmWHhnSUs2dll6N05COXhqUS00dmRJTVVsX3gxZU1XVGxpZjhiZNIByAFBVV95cUxOQ0JZQWVQVDZrVEE1eS1hU3QzZWFIQlRCU3RQeEpCNjFaeTVvUEduZVRCRFF0UEhfVThLbGhZVV93eFlkOHotMm1OMzBfbnN3MTkzd2poa2NrSUo5WHFEV2JMUzIwcXRtQWNlckY0amdMQjF4MUhoZkpuWUs3anAxVEdTSlM4eHZ6Z2IzTXc1eVBNOG0tellPTXIyWG9zQUJ1cWZnMkl0VGRMWGtSRTQ5dkZraWFaTEc1SEF3VmhJQWdpZ3c2WExueQ?oc=5",
           "published": "Fri, 11 Dec 2026 11:00:08 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU44b1cyWnQxTDNtemJpQ1VaZkI5TmNBaUtneC1jQjNza0cyTWs4dGI1Y1J0ZER0ell3c05UUE9rS01EV19iS2hOdG9UemMxSnA5bnRidFlGQnBJQXVGUFFMWmNFTC1UMW9NZF9NeF9FVWpyQmlKaC1jbUxSamJMd0xxR3UyT0laVk9PcTFkRzhOSi1wb2x2VlE2ekl0ZmhtNEFmWHhnSUs2dll6N05COXhqUS00dmRJTVVsX3gxZU1XVGxpZjhiZNIByAFBVV95cUxOQ0JZQWVQVDZrVEE1eS1hU3QzZWFIQlRCU3RQeEpCNjFaeTVvUEduZVRCRFF0UEhfVThLbGhZVV93eFlkOHotMm1OMzBfbnN3MTkzd2poa2NrSUo5WHFEV2JMUzIwcXRtQWNlckY0amdMQjF4MUhoZkpuWUs3anAxVEdTSlM4eHZ6Z2IzTXc1eVBNOG0tellPTXIyWG9zQUJ1cWZnMkl0VGRMWGtSRTQ5dkZraWFaTEc1SEF3VmhJQWdpZ3c2WExueQ?oc=5\" target=\"_blank\">Zhuhai air show: CASIC offers full coastal defence package – from space to missiles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
-        },
-        {
-          "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWo5bHdGSkpIbTB2YVNrc1d3aE1FRVQyVTFhQnUtV3VPczdZMUZ0MElDdWZ3clAtWTZIUnpiaVV6WkJVbTJJRjdBME1KYVFJSUJUdjV0MjVqVGJWTHVOVW9xZkhOLV9aRy1KMC1qTGxrdnNoYTczc3ZaRnB3a1dCcGhZeE1WWDMzU0x2SktNYzZpVGR1UU1rMzJ0SGI0YlZ5ODgxNzE0ZEUzTDdFRkHSAa4BQVVfeXFMTXViXzAxbXIzUVhIbGNBOGFsUEM1d2Y2OXNEQ2pHR0FCV0J2VXlzQ2F0V3hzMV9pb2g4Z0dhQ3hRT2VLZEhrUjVrUnVmakc1RFVEUHE4MC1PT08tUlgybmhRazViODV4RGt2YTZZakVrTFFiOHBuR0U1NVN5YjVHUTY1UEYwdFFhRGFoX2pDVUFXNG9xQW5rclM2QS1vaEZYTEw4blM3cWRWQm9NY0Vn?oc=5",
-          "published": "Sun, 13 Dec 2026 04:49:09 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWo5bHdGSkpIbTB2YVNrc1d3aE1FRVQyVTFhQnUtV3VPczdZMUZ0MElDdWZ3clAtWTZIUnpiaVV6WkJVbTJJRjdBME1KYVFJSUJUdjV0MjVqVGJWTHVOVW9xZkhOLV9aRy1KMC1qTGxrdnNoYTczc3ZaRnB3a1dCcGhZeE1WWDMzU0x2SktNYzZpVGR1UU1rMzJ0SGI0YlZ5ODgxNzE0ZEUzTDdFRkHSAa4BQVVfeXFMTXViXzAxbXIzUVhIbGNBOGFsUEM1d2Y2OXNEQ2pHR0FCV0J2VXlzQ2F0V3hzMV9pb2g4Z0dhQ3hRT2VLZEhrUjVrUnVmakc1RFVEUHE4MC1PT08tUlgybmhRazViODV4RGt2YTZZakVrTFFiOHBuR0U1NVN5YjVHUTY1UEYwdFFhRGFoX2pDVUFXNG9xQW5rclM2QS1vaEZYTEw4blM3cWRWQm9NY0Vn?oc=5\" target=\"_blank\">Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         }
       ]
     },
@@ -746,12 +746,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXpLWUI3UENqV21waUNpN1hTVng0YTdkTXByYVZlOUtDY1F0NzJWYkszWDg4cnNpdXBYVXZHZnpxWHczekhWeEd3TGNYQlMwYjAtdVNnVEJobUoyX2RzRTcwbjNTQ0pPaGhydFU1aTczSmNkNVpSQ3YySGg4MkNhS18zcUNJc2VZWHJySGtKWGxxUmVRWmV0eG5rRXNua3BDZVE?oc=5\" target=\"_blank\">Trump Signs Temporary Spending Bill to Avert Government Shutdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
-          "title": "TIME's Person of the Year Dario Amodei manages stress by feeding chickens and talking to his horse - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUhHVS01aWFjM3R0aTg5Z1pMdHoySS05QjI1VGstVlcxSTJtMVhoal85VHIwWTdWR3RIWFhqekdiRDBuU1B4UkF2ekJnbFlic2RfN0o2TU1hMGpNRXB0TW1TZWtSNWlhUVhxMUl6US1kb1QtTmUydnlJVmVqUEVITlQ0UDRyNXVCX1ZrUWhjVElfbGo0TUljRUtjV2N3cThPck9NVkdhbS1pUGY5cERZSS1lQWtQZU92WVVqRFNCT2M3UjFXb3d0TkIxOTdKQ1NTeExjRk9fc1d5X1c5bDNyRHNCSUh0N19aNGc?oc=5",
-          "published": "Thu, 10 Dec 2026 13:48:17 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUhHVS01aWFjM3R0aTg5Z1pMdHoySS05QjI1VGstVlcxSTJtMVhoal85VHIwWTdWR3RIWFhqekdiRDBuU1B4UkF2ekJnbFlic2RfN0o2TU1hMGpNRXB0TW1TZWtSNWlhUVhxMUl6US1kb1QtTmUydnlJVmVqUEVITlQ0UDRyNXVCX1ZrUWhjVElfbGo0TUljRUtjV2N3cThPck9NVkdhbS1pUGY5cERZSS1lQWtQZU92WVVqRFNCT2M3UjFXb3d0TkIxOTdKQ1NTeExjRk9fc1d5X1c5bDNyRHNCSUh0N19aNGc?oc=5\" target=\"_blank\">TIME's Person of the Year Dario Amodei manages stress by feeding chickens and talking to his horse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
-        },
-        {
           "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
           "published": "Thu, 10 Dec 2026 14:11:15 GMT",
@@ -774,6 +768,12 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5",
           "published": "Sat, 12 Dec 2026 19:00:08 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5\" target=\"_blank\">Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
+          "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVN0YjRuQVJ6Yk9PeG5FVzBacWVaTkM5MVN5ZF9MejFCZVQyU19EVHBsR2NXR1piVkFuMW01emVBZXhNNjdjc1ZjNHAtWW1qYTY5TVFra0FpbUlvV0k5LW15eUdneGUteGxaUW5ka2w4YXlER2d3cFZOcl80T1pnNE8wc25hTDl0NlM5ZGVrOG5hUl83cmpxMkNn?oc=5",
+          "published": "Sun, 13 Dec 2026 22:23:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVN0YjRuQVJ6Yk9PeG5FVzBacWVaTkM5MVN5ZF9MejFCZVQyU19EVHBsR2NXR1piVkFuMW01emVBZXhNNjdjc1ZjNHAtWW1qYTY5TVFra0FpbUlvV0k5LW15eUdneGUteGxaUW5ka2w4YXlER2d3cFZOcl80T1pnNE8wc25hTDl0NlM5ZGVrOG5hUl83cmpxMkNn?oc=5\" target=\"_blank\">Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         }
       ]
     }
